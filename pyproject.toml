@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=40.8", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-netease-sdk"
+version = "3.9.0.79713"
+description = "Minecraft Netease Edition modAPI"
+readme = "README.md"
+authors = [
+  { name = "mc_netease_sdk", email = "mc_sdk@163.com" },
+]
+classifiers = [
+  "Programming Language :: Python :: 2",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "http://mc.163.com/dev/mcmanual/mc-dev/mcdocs"
+PyPI = "https://pypi.org/project/mc-netease-sdk/"
+
+[tool.setuptools]
+py-modules = ["mod_log"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+  "MC*",
+  "Meta*",
+  "Preset*",
+  "apolloCommon*",
+  "lobby*",
+  "lobbyGame*",
+  "master*",
+  "mod*",
+  "service*",
+]
+exclude = ["tests*"]
