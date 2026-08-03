@@ -3,7 +3,7 @@ from setuptools import find_packages, setup
 
 setup(
     name="mc-netease-sdk",
-    version="3.9.0.79713",
+    version="3.9.0.79920",
     description="Minecraft Netease Edition modAPI",
     author="mc_netease_sdk",
     author_email="mc_sdk@163.com",

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mc-netease-sdk"
-version = "3.9.0.79713"
+version = "3.9.0.79920"
 description = "Minecraft Netease Edition modAPI"
 readme = "README.md"
 authors = [

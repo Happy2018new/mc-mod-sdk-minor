@@ -1,7 +1,7 @@
 # mc-netease-sdk
 
 Minecraft Netease Edition modAPI 的公开接口存根，复刻自 PyPI 上发布的
-[`mc-netease-sdk` 3.9.0.79713](https://pypi.org/project/mc-netease-sdk/)。
+[`mc-netease-sdk` 3.9.0.79920](https://pypi.org/project/mc-netease-sdk/)。
 
 该项目用于在游戏引擎外进行代码补全、静态分析和 Mod 开发。绝大多数 API
 只有签名、类型注释和文档，函数体为 `pass`；运行时行为由《我的世界》中国版
@@ -28,10 +28,10 @@ from mod.common import minecraftEnum
 
 ## 上游快照
 
-- 版本：`3.9.0.79713`
-- 发布日期：`2026-06-18`
-- 上游 wheel：`mc_netease_sdk-3.9.0.79713-py2-none-any.whl`
-- wheel SHA-256：`c9b44c67ea259df5d5b6f51792e060a1ee07f0da7be11f3b2ab11629679ec037`
+- 版本：`3.9.0.79920`
+- 发布日期：`2026-07-20`
+- 上游 wheel：`mc_netease_sdk-3.9.0.79920-py2-none-any.whl`
+- wheel SHA-256：`5fb07adc834595b2330c1d6d80620b889fd6f304b4f5c1fe06a08cd71e21efcc`
 - 上游许可证元数据：`MIT Licence`
 
 仓库中的上游 Python 文件按 wheel 内容原样保留。仓库构建配置、说明文档和
